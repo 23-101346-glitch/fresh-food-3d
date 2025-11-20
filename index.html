@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+    <link rel="stylesheet" href="index.css">
+     <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+
+</head>
+
+<body>
+    <nav> 
+       <div class="nd1">
+            <div class="logo"></div>
+            <h2 class="f4">GreenBasket</h2>
+       </div>
+        <h3 class="selected">HOME</h3>
+        <h3>SHOP</h3>
+        <h3 class="f3">ABOUT</h3>
+        <div class="nd2">
+            <div class="icondiv">
+                <div class="icons search"></div>
+            </div>
+              <div class="icondiv">
+                <div class="icons profile"></div>
+            </div>
+              <div class="icondiv">
+                <div class="icons cart"></div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="s1">
+        <div class="s1div1">
+            <div class="hand hand1"></div>   
+           <div class="greenbasketlogo"></div>    
+           <div class="hand hand2"></div>
+        </div>
+        <model-viewer class="starwberry3d" 
+            src="models/strawberry.glb" 
+            ar 
+            ar-modes="webxr scene-viewer quick-look" 
+            camera-controls 
+            tone-mapping="neutral" 
+            poster="poster.webp" 
+            shadow-intensity="0.42" 
+            exposure="1.22"
+            >
+            <div class="progress-bar hide" slot="progress-bar">
+                <div class="update-bar"></div>
+            </div>
+            <button slot="ar-button" id="ar-button">
+                View in your space
+            </button>
+        </model-viewer>
+
+
+        <div class="s1div2">
+            <h1>FRESH IN BOX</h1>
+            <button class="buynow">BUY NOW</button>
+        </div>
+    </section>
+    <section class="s2">
+        <div class="mask1"></div>
+        <div class="basket-container">
+            <div class="basket1"></div>
+            <div class="basket2"></div>
+        </div>
+        <div class="mask2"></div>
+        <div class="line22"></div>
+    </section>
+    
+    <section class="s3">
+        <h4>VEGETABLES</h4>
+        <div class="s3div1">
+            <div class="child1">
+                <div class="child1d1">
+                    <div class="baby1">
+                        <h5  class="red">The pepper moche. Twisted but tasty.</h5>
+                    </div>
+                    <div class="baby1">
+                        <h5  class="green">The cabbage moche. Crunch never looked so good.</h5>
+                    </div>
+                </div>
+                <div class="child1d1">
+                    <div class="baby1">
+                        <h5  class="ginger">The ginger moche. All spice, no shame</h5>
+                    </div>
+                    <div class="baby1">
+                        <h5  class="eggplant">The eggplant moche. Odd shape, rich flavor</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="child2">
+                <div class="threediv"></div>
+                <div class="smallline"></div>
+                <h6 class="brococli">The broccoli moche. Odd shape. Pure goodness.</h6>
+                <div class=" m smallline"></div>
+                <button class="meet360">MEET BROCOLI 360</button>
+            </div>
+        </div>
+    </section>
+    <section class="s4">
+        <div class="mask11"></div>
+        <section class="s3 mm">
+            <h4 class="fruits">FRUITS</h4>
+            <div class="s3div1">
+                <div class="child1">
+                    <div class="child1d1">
+                        <div class="baby1">
+                            <h5  class="tomato">La tomate moche pas parfaite, juste délicieuse.</h5>
+                        </div>
+                        <div class="baby1">
+                            <h5  class="apple">The apple moche. Bruised but brilliant.</h5>
+                        </div>
+                    </div>
+                    <div class="child1d1">
+                        <div class="baby1">
+                            <h5  class="strawberryy">The strawberry moche. Bruised but beautiful.</h5>
+                        </div>
+                        <div class="baby1">
+                            <h5  class="pinnapple">The Pineapple Moche. Spiky but stylish.</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="child2">
+                    <div class="threediv"></div>
+                    <div class="smallline"></div>
+                    <h6 class="brococli">The Avocado Moche. Rough skin, smooth soul.</h6>
+                    <div class=" m smallline"></div>
+                    <button class="meet360">MEET AVACADO 360</button>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <section class="s5">
+        <div class="s5d1">
+            <div class="s5c1">Real food. Real flavor.</div>
+            <div class="s5d2">
+                <h6 class="zerowaste">ZERO WASTE</h6>
+                <div class="applediv">
+                    <div class="applee"></div>
+                    <div class="applee"></div>
+                    <div class="applee"></div>
+                </div>
+                <button class="aboutus"> ABOUT US</button>
+            </div>
+            <div class="simg5"></div>
+        </div>
+        
+    </section>
+    <section class="s6">
+        <div class="s6div">
+            <h6 class="discover">DISCOVER OUR STORY </h6>
+            <p class="storyp">Learn how Green Basket grew from a small family stand to your trusted source for fresh, local produce.”</p>
+            <button class="dsbt">EXPLORE OUR JOURNEY</button>
+        </div>
+    </section>
+
+    <section class="s7">
+        <div class="blurwatermelon"></div>
+        <div class="bluravacado"></div>
+         <div class="blurorange"></div>
+          <div class="blurcarrots"></div>
+          <div class="s7div1">
+            <h6 class="pureflavor">Pure flavour Zero waste</h6>
+            <div class="plasticbag"></div>
+          </div>
+    </section>
+
+    <script src="index.js"></script>
+   
+</body>
+</html>
